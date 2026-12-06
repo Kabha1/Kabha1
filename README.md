@@ -14,7 +14,7 @@ Currently in New-Tech's DevOps Engineering Program. Open to **student and junior
 
 | Project | What it shows |
 |---|---|
-| [sudoku-robot](https://github.com/Kabha1/sudoku-robot) | **Graduation project** (team of 2): a myCobot 280 Pi robot arm that reads a printed Sudoku through an iPhone camera (OpenCV), solves it (backtracking, reinforcement learning, human-style techniques) and writes the solution on the paper with a pen |
+| [sudoku-robot](https://github.com/Kabha1/sudoku-robot) | **Graduation project** (team of 2): a myCobot 280 Pi robot arm that reads a printed Sudoku through a camera (OpenCV), solves it (backtracking, reinforcement learning, human-style techniques) and writes the solution on the paper with a pen |
 | [shop-app](https://github.com/Kabha1/shop-app) | Python app with a full GitHub Actions pipeline: tests on Python 3.12–3.14 with a 100% branch-coverage gate, Ruff, Bandit, pip-audit, Terraform validation and deployment to GitHub Pages |
 | [terraform-aws-network](https://github.com/Kabha1/terraform-aws-network) | Reusable Terraform module for AWS: a VPC with public and private subnets across Availability Zones, an internet gateway and route tables |
 | [devops-journal](https://github.com/Kabha1/devops-journal) | My DevOps learning notes: Git and Linux cheat sheets, checked automatically by CI |
