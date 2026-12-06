@@ -21,7 +21,7 @@ Currently in New-Tech's DevOps Engineering Program. Open to **student and junior
 
 ## Tech
 
-Linux · Bash · Python · Git · GitHub Actions · Terraform · AWS · Docker · Kubernetes (basic) · C · C# · Java · SQL
+Linux · Bash · Python · Git · GitHub Actions · Terraform · AWS · Docker · Kubernetes · C · C# · Java · SQL · HTML · CSS · JavaScript
 
 ## Contact
 
