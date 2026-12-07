@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Pixel-art desk: a CI pipeline on the monitor, a robot arm and a server rack" width="100%">
+</p>
+
 # Hi, I'm Mohammed Kabha
 
 Computer Science student at Netanya Academic College (graduating June 2027), focused on **DevOps and cloud infrastructure**.
